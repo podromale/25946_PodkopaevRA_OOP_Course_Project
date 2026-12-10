@@ -1,0 +1,11 @@
+PROJECT_NAME           = "Auto Service"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = English
+INPUT                  = core app
+FILE_PATTERNS          = *.h
+RECURSIVE              = NO
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+EXTRACT_ALL            = NO
+QUIET                  = YES
+
